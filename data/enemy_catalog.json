@@ -1,0 +1,256 @@
+[
+  {
+    "id": "E001",
+    "name": "アブラムシ",
+    "key": "aphid",
+    "category": "害虫系",
+    "stages": [
+      "トマト温室",
+      "バラ庭園"
+    ],
+    "game_feature": "数が多いが弱い。集団で迫ってくる基本敵。",
+    "agri_knowledge": "植物の汁を吸い、生育を弱らせる。新芽や葉裏に発生しやすい。",
+    "observation": "新芽、葉裏、茎の先端、アリの動き。",
+    "countermeasure": "早期発見、天敵利用、風通し改善、必要に応じた防除。",
+    "asset": "assets/enemies/enemy_aphid.png",
+    "unlock": false
+  },
+  {
+    "id": "E002",
+    "name": "イモムシ",
+    "key": "caterpillar",
+    "category": "害虫系",
+    "stages": [
+      "トマト温室",
+      "果樹園"
+    ],
+    "game_feature": "少し耐久力がある。ゆっくり近づく。",
+    "agri_knowledge": "葉を食害し、被害が進むと葉面積が減って生育に影響する。",
+    "observation": "葉の穴、食べ跡、ふん、葉裏。",
+    "countermeasure": "若齢期の発見、捕殺、発生状況に応じた防除。",
+    "asset": "assets/enemies/enemy_caterpillar.png",
+    "unlock": false
+  },
+  {
+    "id": "E003",
+    "name": "カメムシ",
+    "key": "stinkbug",
+    "category": "害虫系",
+    "stages": [
+      "水田",
+      "果樹園"
+    ],
+    "game_feature": "敵弾を撃つ。果実ステージで危険度が高い。",
+    "agri_knowledge": "作物や果実を吸汁し、品質低下や斑点などの被害につながることがある。",
+    "observation": "果実、葉、園地周辺、雑草地との境界。",
+    "countermeasure": "発生時期の観察、防虫ネット、周辺環境管理、必要な防除。",
+    "asset": "assets/enemies/enemy_stinkbug.png",
+    "unlock": false
+  },
+  {
+    "id": "E004",
+    "name": "コナジラミ",
+    "key": "whitefly",
+    "category": "害虫系",
+    "stages": [
+      "トマト温室",
+      "バラ庭園"
+    ],
+    "game_feature": "左右に揺れて動く。当てにくい。",
+    "agri_knowledge": "葉裏に寄生し、吸汁やすす病の原因になることがある。",
+    "observation": "葉裏、株を揺らしたときに飛ぶ白い小虫。",
+    "countermeasure": "黄色粘着板、葉裏観察、侵入防止、早期対応。",
+    "asset": "assets/enemies/enemy_whitefly.png",
+    "unlock": false
+  },
+  {
+    "id": "E005",
+    "name": "ハダニ",
+    "key": "mite",
+    "category": "害虫系",
+    "stages": [
+      "トマト温室",
+      "バラ庭園"
+    ],
+    "game_feature": "小さく素早い。細かく移動する。",
+    "agri_knowledge": "葉の汁を吸い、葉色低下やかすり状の被害を起こす。乾燥条件で増えやすい。",
+    "observation": "葉裏、葉のかすれ、細い糸状の痕跡。",
+    "countermeasure": "葉裏観察、湿度管理、発生初期の対応。",
+    "asset": "assets/enemies/enemy_mite.png",
+    "unlock": false
+  },
+  {
+    "id": "E006",
+    "name": "アザミウマ",
+    "key": "thrips",
+    "category": "害虫系",
+    "stages": [
+      "バラ庭園",
+      "果樹園"
+    ],
+    "game_feature": "細長く、斜めにすばやく移動する。",
+    "agri_knowledge": "花や新芽、果実表面に被害を出すことがあり、品質低下につながる。",
+    "observation": "花の内部、新芽、傷やかすれ、変色。",
+    "countermeasure": "花の観察、粘着板、侵入防止、早期対応。",
+    "asset": "assets/enemies/enemy_thrips.png",
+    "unlock": false
+  },
+  {
+    "id": "E007",
+    "name": "ヨトウムシ",
+    "key": "armyworm",
+    "category": "害虫系",
+    "stages": [
+      "トマト温室",
+      "水田"
+    ],
+    "game_feature": "夜に強くなる設定。耐久力が高い。",
+    "agri_knowledge": "葉を食害し、発見が遅れると被害が大きくなりやすい。",
+    "observation": "葉の食害、ふん、株元、夜間の活動。",
+    "countermeasure": "若齢期発見、発生調査、必要な防除。",
+    "asset": "assets/enemies/enemy_armyworm.png",
+    "unlock": false
+  },
+  {
+    "id": "E008",
+    "name": "ウンカ",
+    "key": "planthopper",
+    "category": "害虫系",
+    "stages": [
+      "水田"
+    ],
+    "game_feature": "群れで出現し、列を乱して進む。",
+    "agri_knowledge": "稲の汁を吸い、生育不良や坪枯れにつながることがある。",
+    "observation": "株元、葉色変化、田面近くの小さな虫。",
+    "countermeasure": "発生予察、株元観察、適切な水管理と防除。",
+    "asset": "assets/enemies/enemy_planthopper.png",
+    "unlock": false
+  },
+  {
+    "id": "E009",
+    "name": "ナメクジ",
+    "key": "slug",
+    "category": "害虫系",
+    "stages": [
+      "バラ庭園",
+      "果樹園"
+    ],
+    "game_feature": "地面近くをゆっくり移動する。弾が当たりにくい。",
+    "agri_knowledge": "葉や苗を食害し、湿った場所で活動しやすい。",
+    "observation": "食害跡、粘液の跡、鉢下や湿った場所。",
+    "countermeasure": "ほ場周辺整理、過湿回避、発生場所の確認。",
+    "asset": "assets/enemies/enemy_slug.png",
+    "unlock": false
+  },
+  {
+    "id": "E010",
+    "name": "鳥型モンスター",
+    "key": "bird",
+    "category": "環境・管理系",
+    "stages": [
+      "果樹園",
+      "水田"
+    ],
+    "game_feature": "画面上を横切る高速敵。",
+    "agri_knowledge": "鳥害は果実や種子、苗などに被害を与えることがある。",
+    "observation": "果実の食害、足跡、飛来時刻、園地周辺。",
+    "countermeasure": "防鳥ネット、見回り、被害時期の把握。",
+    "asset": "assets/enemies/enemy_bird.png",
+    "unlock": false
+  },
+  {
+    "id": "E011",
+    "name": "雑草モンスター",
+    "key": "weed",
+    "category": "環境・管理系",
+    "stages": [
+      "水田",
+      "果樹園"
+    ],
+    "game_feature": "倒さないと画面下の作物エリアをふさぐ。",
+    "agri_knowledge": "雑草は水分、養分、光を作物と競合し、病害虫のすみかになることもある。",
+    "observation": "株元、畝間、ほ場周辺、発生初期の小さな雑草。",
+    "countermeasure": "早期除草、草生管理、マルチ、防草対策。",
+    "asset": "assets/enemies/enemy_weed.png",
+    "unlock": false
+  },
+  {
+    "id": "E012",
+    "name": "うどんこ病クラウド",
+    "key": "powdery_mildew",
+    "category": "病気系",
+    "stages": [
+      "バラ庭園",
+      "トマト温室"
+    ],
+    "game_feature": "白い雲のように広がり、ゆっくり増殖する。",
+    "agri_knowledge": "葉や茎に白い粉状の症状が出る病気。風通しや管理条件が関係する。",
+    "observation": "葉の表面、若い葉、風通しの悪い場所。",
+    "countermeasure": "風通し改善、発生初期対応、適切な肥培管理。",
+    "asset": "assets/enemies/enemy_powdery_mildew.png",
+    "unlock": false
+  },
+  {
+    "id": "E013",
+    "name": "灰色かび病ミスト",
+    "key": "gray_mold",
+    "category": "病気系",
+    "stages": [
+      "バラ庭園",
+      "トマト温室"
+    ],
+    "game_feature": "霧のように広がり、触れると視界が悪くなる。",
+    "agri_knowledge": "多湿条件で発生しやすく、花や果実、葉に被害を出すことがある。",
+    "observation": "枯れた花、傷んだ葉、湿気がこもる場所。",
+    "countermeasure": "換気、過湿回避、残さ整理、早期発見。",
+    "asset": "assets/enemies/enemy_gray_mold.png",
+    "unlock": false
+  },
+  {
+    "id": "E014",
+    "name": "根腐れスライム",
+    "key": "root_rot",
+    "category": "病気系",
+    "stages": [
+      "アグリDX研究所",
+      "トマト温室"
+    ],
+    "game_feature": "地面から出現し、作物エリアにダメージを与える。",
+    "agri_knowledge": "過湿や排水不良などで根が傷み、生育不良につながることがある。",
+    "observation": "株のしおれ、根の変色、排水状態、土壌の過湿。",
+    "countermeasure": "排水改善、適切な水管理、土壌環境の確認。",
+    "asset": "assets/enemies/enemy_root_rot.png",
+    "unlock": false
+  },
+  {
+    "id": "E015",
+    "name": "肥料不足ゴーレム",
+    "key": "nutrient_deficiency",
+    "category": "環境・管理系",
+    "stages": [
+      "アグリDX研究所",
+      "果樹園"
+    ],
+    "game_feature": "硬い。弱点は光ショットとスキャン。",
+    "agri_knowledge": "養分不足は葉色低下や生育不良につながる。作物の状態を観察することが重要。",
+    "observation": "葉色、草丈、生育ムラ、下葉の変化。",
+    "countermeasure": "観察記録、土壌診断、適切な施肥設計。",
+    "asset": "assets/enemies/enemy_nutrient_deficiency.png",
+    "unlock": false
+  },
+  {
+    "id": "B001",
+    "name": "害虫クイーン",
+    "key": "pest_queen",
+    "category": "ボス系",
+    "stages": [
+      "アグリDX研究所"
+    ],
+    "game_feature": "敵を召喚し、HP半分以下で怒り状態になる。",
+    "agri_knowledge": "病害虫管理では、発生要因を総合的に見て、観察・環境改善・防除を組み合わせることが大切。",
+    "observation": "発生場所、発生数、作物の状態、環境条件。",
+    "countermeasure": "IPMの考え方、記録、早期対応、環境保全型農業。",
+    "asset": "assets/enemies/enemy_pest_queen.png",
+    "unlock": false
+  }
+]

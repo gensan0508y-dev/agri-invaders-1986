@@ -1,0 +1,63 @@
+{
+  "project": "AGRI INVADERS 1986",
+  "target_total_size": "under 100MB",
+  "asset_policy": "Use small transparent PNG sprites and WebP backgrounds/title for GitHub Pages.",
+  "files": [
+    "assets/backgrounds/bg_greenhouse_lab.webp",
+    "assets/effects/clean_effect.png",
+    "assets/effects/leaf_burst.png",
+    "assets/effects/water_splash_big.png",
+    "assets/effects/water_splash_small.png",
+    "assets/enemies/enemy_aphid.png",
+    "assets/enemies/enemy_caterpillar.png",
+    "assets/enemies/enemy_pest_queen.png",
+    "assets/enemies/enemy_stinkbug.png",
+    "assets/enemies/enemy_whitefly.png",
+    "assets/items/bullet_water.png",
+    "assets/items/item_eco_shield.png",
+    "assets/items/item_heart.png",
+    "assets/items/item_lab_drone.png",
+    "assets/items/item_light_boost.png",
+    "assets/items/item_water_boost.png",
+    "assets/player/player_damage.png",
+    "assets/player/player_idle.png",
+    "assets/player/player_shoot.png",
+    "assets/ui/title_agri_invaders.webp"
+  ],
+  "education_v2": {
+    "enemy_catalog_count": 16,
+    "stage_count": 5,
+    "quiz_per_stage": 4,
+    "evaluation": {
+      "knowledge_skill": "Q1 + Q2",
+      "thinking_judgment": "Q3 + Q4"
+    },
+    "new_files": [
+      "data/enemy_catalog.json",
+      "data/stage_lessons.json",
+      "ENEMY_ZUKAN_PLAN.md",
+      "MINI_CHECK_4QUESTIONS.md",
+      "claude_code_prompt_edu_v2.md"
+    ]
+  },
+  "added_enemy_images_v3": {
+    "count": 10,
+    "files": [
+      "assets/enemies/enemy_mite.png",
+      "assets/enemies/enemy_thrips.png",
+      "assets/enemies/enemy_armyworm.png",
+      "assets/enemies/enemy_planthopper.png",
+      "assets/enemies/enemy_slug.png",
+      "assets/enemies/enemy_bird.png",
+      "assets/enemies/enemy_weed.png",
+      "assets/enemies/enemy_powdery_mildew.png",
+      "assets/enemies/enemy_root_rot.png",
+      "assets/enemies/enemy_nutrient_deficiency.png"
+    ]
+  },
+  "final_check": {
+    "gray_mold_asset_added": "assets/enemies/enemy_gray_mold.png",
+    "final_prompt": "CLAUDE_CODE_FINAL_PROMPT.md",
+    "all_enemy_assets_set": true
+  }
+}
